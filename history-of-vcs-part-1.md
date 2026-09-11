@@ -1,9 +1,10 @@
+Version control (also known as revision control, source control, and source code management) is the [software engineering](https://en.wikipedia.org/wiki/Software_engineering_management) practice of controlling, organizing, and tracking different versions in history of [computer files](https://en.wikipedia.org/wiki/Computer_file) – primarily [source code](https://en.wikipedia.org/wiki/Source_code) [text files](https://en.wikipedia.org/wiki/Text_files), but generally any type of file.
+
 1. source code control system is written in SNOBOL4 in 1973.
 later its version 4 is rewritten in c in 1977.
 
-2.A characteristic feature of SCCS is the sccsid string that is embedded into source code, and automatically updated by SCCS for each revisionThis example illustrates its use in the 
+<img width="635" height="344" alt="image" src="https://github.com/user-attachments/assets/8bb3477d-e626-4308-a6a4-8b77a6785565" />
 
- static char sccsid[] = "@(#)ls.c        8.1 (Berkeley) 6/11/93";
 
 3.version 4 used text based history file format where as earlier used binary based history file format.
 
