@@ -14,3 +14,5 @@ Disadvantages
 
     There is little security, in the sense that the version history can be edited by the users.
     Only one user can work on a file at a time.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f4ac5e0d-0c06-4a83-9530-881348f604e5" />
